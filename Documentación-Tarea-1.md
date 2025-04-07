@@ -73,7 +73,20 @@ Para tomar decisiones de inventario y finanzas.
 
 ---
 
-# HU5: Ingreso a sistema  
+# HU5: Creación de usuario 
+**Como emprendedor**  
+Quiero registrar a mis empleados 
+Para que colaboren en la gestión de inventario 
+
+### Validación  
+- Al crear un usuario, solicitará y validará el nombre y contraseña para enforzar el sentido de estas.
+
+### Verificación  
+- Si el nombre o la contraseña no son válidos, volverá a solcitarlos.
+
+---
+
+# HU6: Ingreso a sistema  
 **Como emprendedor**  
 Quiero que solo accedan otros usuarios autorizados  
 Para proteger la integridad de los datos.  

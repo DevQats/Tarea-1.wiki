@@ -3,7 +3,8 @@
 | **Actividad**                               | **Responsable(s)**       |  
 |---------------------------------------------|--------------------------|  
 | Levantamiento de requerimientos             | Sebastián y Joanna       |  
-| Creación de repositorio e integración con Slack | Joanna                 |  
+| Creación de repositorio                     | Joanna                   |
+| Integración con Slack                       | Sebastián                |
 | Gestión administrativa de repositorio       | Joanna                   |  
 | Actualización README                        | Sebastián                |  
 | Creación de menú principal, SQLite3 y logs  | Sebastián                |  
